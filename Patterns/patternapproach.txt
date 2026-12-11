@@ -1,0 +1,10 @@
+Patterns--> nested loops
+
+1) For the outer loop, count the number of lines
+
+2)for inner loop focus on columns
+and connect them somehow with the rows.
+
+3)print them(*) inside thr inner for loop
+
+4)observe symmetry(optional)
